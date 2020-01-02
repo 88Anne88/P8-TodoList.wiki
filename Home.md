@@ -1,0 +1,13 @@
+# Bienvenue sur le wiki de l'application "Todo-list".
+
+Ce projet fait parti du parcours Développeur d'application Front-End d'**Openclassrooms**. (projet N°8)
+
+Le wiki est composé de 4 parties distinctes:
+
+* La Description fonctionnelle de l'application
+* La Description technique 
+* Le détails des optimisations apportées (corrections des bugs, ajout des tests, modifications de code...)
+* L'Audit de performance
+
+    * Comparatif de performance avec le site todolistme.net
+    * Préconisations d'optimisation de performance de notre application en vue d'un éventuel scaling.
