@@ -4,7 +4,7 @@ Ce projet fait parti du parcours Développeur d'application Front-End d'**Opencl
 
 Le wiki est composé de 4 parties distinctes:
 
-* La Description fonctionnelle de l'application
+* La [Description Fonctionnelle](https://github.com/88Anne88/P8-TodoListApp/wiki/Descritpion-Fonctionnelle) de l'application
 * La Description technique 
 * Le détails des optimisations apportées (corrections des bugs, ajout des tests, modifications de code...)
 * L'Audit de performance
