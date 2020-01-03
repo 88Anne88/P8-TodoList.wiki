@@ -41,12 +41,12 @@ p8
 * Le dossier `node_modules` contient les **dépendences** nécéssaires au projet.
 Il contient le framework **jasmine** pour réaliser nos tests.Il contient également **les feuilles de style** de notre application .
 * Le dossier `test` contient nos tests unitaires qui fonctionneront avec Jasmine.(le fichier javascript et la page html pour visualiser les résultats des tests)
-*Le fichier `index.html` lance l'application dans le navigateur. 
+* Le fichier `index.html` lance l'application dans le navigateur. 
 * Le fichier `package.json` liste les dépendances nécéssaires à installer avec **npm**.
 * Le fichier `conf.json` permet de générer une documentation JSDOC si souhaité pour approfondir la documentation du projet.
 
-#Fonctionnement technique:
-Notre application est basée sur une architecture **Model-Vue-Controller **(MVC) en Javascript.
+# Fonctionnement technique:
+Notre application est basée sur une architecture **Model-Vue-Controller**(MVC) en Javascript.
 Nous avons donc 3 principaux modules:modèle,vue et contrôleur.
 le fichier store est une déclinaison du modèle pour stocker les données
 le fichier template.js permet de générer une trame de présentation html d'une todo qui est alimentée avec les données rentrées de l'utilisateur.
