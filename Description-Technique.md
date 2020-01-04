@@ -24,12 +24,15 @@ p8
 |____+--node_modules
 |        |____+--todomvc-app-css
 |        |        +--index.css
-|        |____+--todomvc-common
 |        |...
+|        
 |            
 |____+--test
 |        +--ControllerSpec.js
 |        +--SpecRunner.html
+|
+|____+--docs
+|        ...
 | 
 |+--package.json
 |+--conf.json`
@@ -68,7 +71,7 @@ il s'agit de la **base de données**.L'objet store est stocké dans le **LocalSt
 * `Store`: Créer une nouvelle base de données sous la forme d'un objet ayant pour clé 'todos' et pour valeur une collection de tâches.Celle collection sera vide[] au démarrage de l'application.
 * `Store.prototype.find` : Trouve une donnée dans la base à partir d'une requête (query)
 * `Store.prototype.findAll` : Récupère toutes les données de la collection todos[].
-* `Store.prototype.sav`e : Enregistre la tâche dans la bdd,si la tâche existe déja cela actualise ses propriétés, sinon cela créer une nouvelle tâche todo.
+* `Store.prototype.save` : Enregistre la tâche dans la bdd,si la tâche existe déja cela actualise ses propriétés, sinon cela créer une nouvelle tâche todo.
 * `Store.prototype.remove` : Retire une tâche todo de la base.
 * `Store.prototype.drop` : Efface toute la base ;en réinitialisant les todos en une collection vide [].
 
@@ -97,7 +100,7 @@ Ce fichier gère l'affichage et la manipulation du DOM à partir du template qu'
 
 La fonction View permet 2 types d'actions : 
 
-* Encapsuler un évenement d'une tâche donnée avec un gestionnaire d'évènement **(bind)**
+* Attache un évènement d'une tâche donnée avec un gestionnaire d'évènement **(bind)**
 * Faire le rendu d'une commande avec ses options **(render)**
 
 Les fonctions:
