@@ -47,4 +47,5 @@ Les bonnes pratiques sont moyennes
 * Utilisation d'**un ratio de contraste** de couleur plus élevé sur les paragraphes afin d’améliorer l’accessibilité.
 * Ajout d'un **label** à l’input de classe new-todo pour faciliter la navigation des technologies d’assistance à la lecture de contenu.
 * Ajout d'une balise **meta description** dans le fichier index.html et  **meta name'viewport'** pour rendre le code **mobile friendly** et permettre un meilleur référencement par les moteurs de recherche.
-* Préconisation d'utiliser le protocole **HTTP2** en production pour accélérer la connexion.
+* Préconisation d'utiliser le protocole **HTTP2** en production pour accélérer la connexion et **https** pour la sécurité.
+* Minifier le code (css,javascript,html)
