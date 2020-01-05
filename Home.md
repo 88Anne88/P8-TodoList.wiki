@@ -6,7 +6,7 @@ Le wiki est composé de 4 parties distinctes:
 
 * La [Description Fonctionnelle](https://github.com/88Anne88/P8-TodoListApp/wiki/Descritpion-Fonctionnelle) de l'application.
 * La [Description Technique](https://github.com/88Anne88/P8-TodoListApp/wiki/Description-Technique).
-* Le détails des optimisations apportées (corrections des bugs, ajout des tests, modifications de code...).
+* Les [Optimisations apportées](https://github.com/88Anne88/P8-TodoListApp/wiki/Optimisations) (corrections des bugs, ajout des tests, modifications de code...).
 * L'Audit de performance:
 
     * Comparatif de performance avec le site todolistme.net
