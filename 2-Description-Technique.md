@@ -50,7 +50,7 @@ Il contient le framework **jasmine** pour réaliser nos tests.Il contient égale
 
 # Fonctionnement technique:
 Notre application est basée sur une architecture **Model-Vue-Controller**(MVC) en Javascript.
-Nous avons donc 5 classes: Modele,Store,View,Controlleur,Template,Todo.
+Nous avons 6 classes: Modele,Store,View,Controlleur,Template,Todo.
 le fichier store est une déclinaison du modèle pour stocker les données
 le fichier template.js permet de générer une trame de présentation html d'une todo qui est alimentée avec les données rentrées de l'utilisateur.
 le fichier helpers.js contient des fonctions qui permettent de manipuler le DOM.
