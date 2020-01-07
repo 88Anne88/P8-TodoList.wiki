@@ -42,7 +42,7 @@ p8
 # Présentation des fichiers
 * Le dossier `js` contient tous les fichiers javascript nécéssaires à l'application pour faire fonctionner la todo-list.
 * Le dossier `node_modules` contient les **dépendences** nécéssaires au projet.
-Il contient le framework **jasmine** pour réaliser nos tests.Il contient également **les feuilles de style** de notre application .
+Il contient le framework **jasmine** pour réaliser nos tests.Il contient également **les feuilles de style** de notre application et JSDoc pour générer une documentation détaillée.
 * Le dossier `test` contient nos tests unitaires qui fonctionneront avec Jasmine.(le fichier javascript et la page html pour visualiser les résultats des tests)
 * Le fichier `index.html` lance l'application dans le navigateur. 
 * Le fichier `package.json` liste les dépendances nécéssaires à installer avec **npm**.
