@@ -24,9 +24,10 @@ p8
 |____+--node_modules
 |        |____+--todomvc-app-css
 |        |        +--index.css
+|        |____+--jsdoc
+|        |    ...
 |        |...
-|        
-|            
+|                   
 |____+--test
 |        +--ControllerSpec.js
 |        +--SpecRunner.html
